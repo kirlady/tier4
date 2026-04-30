@@ -26,7 +26,7 @@ const createCartData = (productElement) => {
     q = parseFloat(q);
     if (isNaN(q) || q <= 0) return alert("Invalid quantity");
 
-    const name = productElement.querySelector("h2").textContent;
+    const name = productElement.querySelector("h3").textContent;
     const prix = parseFloat(productElement.querySelector(".price").textContent.replace("$", ""));
 
     // Перевіряємо, чи такий товар вже є в корзині
